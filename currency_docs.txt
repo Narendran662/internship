@@ -1,0 +1,16 @@
+Currency Converter Application — Official Knowledge Base
+
+1. Application Overview
+This Currency Converter web application converts amounts between major global currencies such as USD, INR, EUR, GBP, JPY, AUD, CAD, SGD, AED, and CHF.
+It supports live exchange rates with automatic fallback rates, interactive historical trend charts, and dark/light theme switching.
+
+2. Preferences & Default Settings
+The default currency pair is USD to INR with a default amount of 100.
+User preferences (from currency, to currency, and amount) are automatically saved to SQLite and localStorage.
+
+3. Recent Conversion History
+Users can click "Save to Recent" to store up to 8 recent conversions, including the amount, source currency, target currency, converted value, exchange rate, and timestamp.
+Saved conversions can be cleared or deleted anytime.
+
+4. Popular Currency Codes
+USD (United States Dollar), INR (Indian Rupee), EUR (Euro), GBP (British Pound), JPY (Japanese Yen), AUD (Australian Dollar), CAD (Canadian Dollar), AED (UAE Dirham), SGD (Singapore Dollar).
